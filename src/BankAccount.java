@@ -14,12 +14,13 @@ public class BankAccount {
             throw new IllegalArgumentException("Сумма должна быть > 0");
         }
         balance += amount;
+        System.out.println("Сумма: " + amount + " зачислена.");
     }
 
     // снять деньги — с проверкой
     public void withdraw(double amount) {
         if (amount > balance) {
-            throw new IllegalStateException("Недостаточно средств");
+            System.out.println("Недостаточно средств");
         }
         balance -= amount;
     }
