@@ -3,12 +3,10 @@ public class Rectangle extends Shape implements Resizable {
 
     public Rectangle(String color, double width, double height) {
         super(color);
-        if (width >0 && height > 0) {
-            this.width = width;
-            this.height = height;
-        } else {
-            throw new IllegalArgumentException("width and height must be positive");
-        }
+        if (width <= 0 || height <= 0) throw new IllegalArgumentException("width and height must be positive");
+        this.width = width;
+        this.height = height;
+
 
     }
 
@@ -19,9 +17,8 @@ public class Rectangle extends Shape implements Resizable {
 
     @Override
     public void scale(double factor) {
-        if (factor > 0) {
-            this.width *= factor;
-            this.height *= factor;
-        }
+        if (factor <= 0) throw new IllegalArgumentException("factor must be positive");
+        this.width *= factor;
+        this.height *= factor;
     }
 }

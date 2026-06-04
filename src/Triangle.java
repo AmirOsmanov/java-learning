@@ -3,12 +3,9 @@ public class Triangle extends Shape {
 
     public Triangle(String color, double base, double height) {
         super(color);
-        if (base >0 && height > 0) {
-            this.base = base;
-            this.height = height;
-        } else {
-            throw new IllegalArgumentException("base and height must be positive");
-        }
+        if (base <= 0 || height <= 0) throw new IllegalArgumentException("base and height must be positive");
+        this.base = base;
+        this.height = height;
     }
 
     @Override
