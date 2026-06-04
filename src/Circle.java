@@ -1,8 +1,8 @@
 public class Circle extends Shape implements Resizable {
     private double radius;
 
-    public Circle(String shapeName, double radius) {
-        super(shapeName);
+    public Circle(String color, double radius) {
+        super(color);
         this.radius = radius;
     }
 

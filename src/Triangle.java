@@ -1,9 +1,9 @@
-class Triangle extends Shape {
+public class Triangle extends Shape {
     private final double base, height;
     // конструктор + calculateArea() = 0.5 * base * height
 
-    public Triangle(String shapeName, double base, double height) {
-        super(shapeName);
+    public Triangle(String color, double base, double height) {
+        super(color);
         this.base = base;
         this.height = height;
     }

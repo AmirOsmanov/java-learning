@@ -1,9 +1,9 @@
-class Rectangle extends Shape implements Resizable {
+public class Rectangle extends Shape implements Resizable {
     private double width, height;
     // конструктор + calculateArea() = width * height
 
-    public Rectangle(String shapeName, double width, double height) {
-        super(shapeName);
+    public Rectangle(String color, double width, double height) {
+        super(color);
         this.width = width;
         this.height = height;
     }
