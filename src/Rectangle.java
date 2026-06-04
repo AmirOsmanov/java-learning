@@ -1,11 +1,15 @@
 public class Rectangle extends Shape implements Resizable {
     private double width, height;
-    // конструктор + calculateArea() = width * height
 
     public Rectangle(String color, double width, double height) {
         super(color);
-        this.width = width;
-        this.height = height;
+        if (width >0 && height > 0) {
+            this.width = width;
+            this.height = height;
+        } else {
+            throw new IllegalArgumentException("width and height must be positive");
+        }
+
     }
 
     @Override

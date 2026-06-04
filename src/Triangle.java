@@ -1,11 +1,14 @@
 public class Triangle extends Shape {
     private final double base, height;
-    // конструктор + calculateArea() = 0.5 * base * height
 
     public Triangle(String color, double base, double height) {
         super(color);
-        this.base = base;
-        this.height = height;
+        if (base >0 && height > 0) {
+            this.base = base;
+            this.height = height;
+        } else {
+            throw new IllegalArgumentException("base and height must be positive");
+        }
     }
 
     @Override

@@ -3,7 +3,12 @@ public class Circle extends Shape implements Resizable {
 
     public Circle(String color, double radius) {
         super(color);
-        this.radius = radius;
+        if (radius > 0) {
+            this.radius = radius;
+        }
+        else {
+            throw new IllegalArgumentException("radius must be positive");
+        }
     }
 
     @Override
